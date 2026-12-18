@@ -1,7 +1,7 @@
 # Audition Grand Esports 2026 — Production Portfolio
 
-Trang portfolio trình diễn hệ thống visual LED 7 màn hình và đồ họa phát sóng trực tiếp giải đấu **Audition Grand Esports 2026**.
+Interactive stage LED simulation & live esports broadcast graphics portfolio for **Audition Grand Esports 2026**.
 
-## Xuất bản lên GitHub Pages
-1. Đẩy nhánh `main` lên repository GitHub công khai.
-2. Mở **Settings → Pages → Build and deployment**: chọn `Deploy from a branch`, nhánh `main` / thư mục `/ (root)`.
+## Live Deployment (GitHub Pages)
+- Live URL: `https://tuna1603.github.io/Audition-Grand-Esports-2026-portfolio/`
+- Branch: `main` / `/ (root)`
